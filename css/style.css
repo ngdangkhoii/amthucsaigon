@@ -1,0 +1,192 @@
+body {
+    background-color: #fff8f2;
+    font-family: Arial, sans-serif;
+}
+
+/* 1. HEADER */
+.header {
+    background: linear-gradient(to right, #e67e22, #f5b041);
+    padding: 25px;
+    color: #4a2511;
+}
+
+.header h1 {
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.img-placeholder {
+    background-color: #f3e5d8;
+    color: #7a4218;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.img-placeholder img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.logo-box {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    font-size: 13px;
+}
+
+.header-img-box {
+    width: 100%;
+    height: 110px;
+    font-size: 14px;
+}
+
+/* 3. CAROUSEL */
+.carousel-box {
+    position: relative;
+    width: 100%;
+    height: 350px;
+    background-color: #f6e7d8;
+    overflow: hidden;
+}
+
+.carousel-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.carousel-caption-custom {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    padding: 14px 20px;
+    text-align: center;
+}
+
+.section-title {
+    color: #a04000;
+    font-weight: bold;
+    margin: 35px 0 25px;
+    text-align: center;
+}
+
+/* 4. CARD SẢN PHẨM & TIN TỨC */
+.product-card {
+    background: white;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    height: 100%;
+}
+
+.product-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-box {
+    width: 100%;
+    height: 180px;
+    background-color: #f7ece1;
+    border-bottom: 2px dashed #e0b088;
+    overflow: hidden;
+    padding: 0;
+}
+
+.card-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.product-card h5 {
+    color: #4a2511;
+    font-weight: bold;
+}
+
+.price {
+    color: #d35400;
+    font-weight: bold;
+}
+
+.btn-orange {
+    background: #e67e22;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 8px 20px;
+}
+
+.btn-orange:hover {
+    background: #ba4a00;
+    color: white;
+}
+
+.btn-outline-orange {
+    color: #d35400;
+    border: 1px solid #d35400;
+    border-radius: 20px;
+    padding: 6px 18px;
+}
+
+.btn-outline-orange:hover {
+    background: #d35400;
+    color: white;
+}
+
+/* 5. NỘI DUNG KHÁC */
+.about-box {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+.info-box {
+    background: #fdebd0;
+    padding: 25px;
+    border-radius: 15px;
+    margin-top: 35px;
+}
+
+/* 6. FOOTER */
+.footer {
+    background: #f5d6b8;
+    padding: 35px 25px 20px;
+    color: #4a2511;
+    margin-top: 40px;
+}
+
+.footer h5 {
+    color: #873600;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.footer a {
+    color: #4a2511;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 6px;
+}
+
+.footer a:hover {
+    color: #ba4a00;
+    text-decoration: underline;
+}

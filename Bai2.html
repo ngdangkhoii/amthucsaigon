@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trang chủ - SÀI GÒN FOOD</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- 1. HEADER -->
+    <header class="header">
+        <div class="row align-items-center g-3">
+            <div class="col-md-8 d-flex align-items-center gap-3">
+                <div class="img-placeholder logo-box">
+                    <img src="images/logoo.png" alt="Logo Sài Gòn Food">
+                </div>
+                <div>
+                    <h1>SÀI GÒN FOOD</h1>
+                    <p class="mb-0">Hương vị phố thị - Đậm đà bản sắc ẩm thực TP.HCM</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="img-placeholder header-img-box">
+                    <img src="images/amthuc.jpg" alt="Ẩm thực TP.HCM">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. NAVBAR -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">Menu</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="index.html">Trang chủ</a></li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Món ngon</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#row1">Món ăn sáng</a></li>
+                            <li><a class="dropdown-item" href="#row2">Món chính đặc sản</a></li>
+                            <li><a class="dropdown-item" href="#row3">Ăn vặt đường phố</a></li>
+                            <li><a class="dropdown-item" href="#row3">Thức uống &amp; Tráng miệng</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Địa điểm</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#row4">Quận 1 - Trung tâm</a></li>
+                            <li><a class="dropdown-item" href="#row4">Quận 5 - Chợ Lớn</a></li>
+                            <li><a class="dropdown-item" href="#row4">Quận 4 - Phố ẩm thực</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Tin tức</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#row4">Khám phá quán ngon</a></li>
+                            <li><a class="dropdown-item" href="#row5">Lễ hội ẩm thực</a></li>
+                            <li><a class="dropdown-item" href="#row5">Bí quyết nấu ăn</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a class="nav-link" href="#gioithieu">Giới thiệu</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#lienhe">Liên hệ</a></li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-outline-success" type="button">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 3. CAROUSEL -->
+    <div id="carouselSaigon" class="carousel slide mt-3" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselSaigon" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#carouselSaigon" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#carouselSaigon" data-bs-slide-to="2"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <div class="carousel-box">
+                    <img src="images/comtamvapho.png" alt="Cơm tấm và phở">
+                    <div class="carousel-caption-custom">
+                        <h3 class="mb-1">Cơm tấm &amp; Phở Sài Gòn</h3>
+                        <p class="mb-0">Hương vị ẩm thực đậm đà đặc trưng của người TP. Hồ Chí Minh.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-box">
+                    <img src="images/banhmii.png" alt="Bánh mì Sài Gòn">
+                    <div class="carousel-caption-custom">
+                        <h3 class="mb-1">Bánh mì Sài Gòn</h3>
+                        <p class="mb-0">Món ăn đường phố nổi tiếng thế giới với vỏ giòn rụm và nhân đầy đặn.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <div class="carousel-box">
+                    <img src="images/amthucdamda.png" alt="Ẩm thực đêm TP.HCM">
+                    <div class="carousel-caption-custom">
+                        <h3 class="mb-1">Ẩm thực đêm phố thị</h3>
+                        <p class="mb-0">Trải nghiệm không khí ăn uống nhộn nhịp tại các khu chợ đêm TP.HCM.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselSaigon" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon bg-dark rounded-circle"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselSaigon" data-bs-slide="next">
+            <span class="carousel-control-next-icon bg-dark rounded-circle"></span>
+        </button>
+    </div>
+
+    <!-- 4. CARD: SẢN PHẨM & TIN TỨC (5 ROWS) -->
+    <h2 class="section-title">SẢN PHẨM - MÓN NGON TP.HCM</h2>
+
+    <div class="row g-4 mb-4" id="row1">
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/suonbichatrungg.jpeg" alt="Cơm Tấm Sườn Bì Chả Trứng"></div>
+                <div class="p-3">
+                    <h5>Cơm Tấm Sườn Bì Chả Trứng</h5>
+                    <p class="price">45.000đ</p>
+                    <p>Cơm tấm dẻo thơm ăn kèm sườn nướng mật ong, bì, chả trứng và nước mắm.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/banhmithit.jpg" alt="Bánh Mì Thịt Đặc Biệt"></div>
+                <div class="p-3">
+                    <h5>Bánh Mì Thịt Đặc Biệt</h5>
+                    <p class="price">30.000đ</p>
+                    <p>Vỏ bánh giòn rụm kèm pate, bơ, thịt nguội, chả lụa và đồ chua.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/hutieu.jpg" alt="Hủ Tiếu Nam Vang"></div>
+                <div class="p-3">
+                    <h5>Hủ Tiếu Nam Vang</h5>
+                    <p class="price">55.000đ</p>
+                    <p>Nước dùng ngọt thanh từ xương kèm tôm tươi, thịt bằm và trứng cút.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-4" id="row2">
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/bunthitnuongchagio.webp" alt="Bún Thịt Nướng Chả Giò"></div>
+                <div class="p-3">
+                    <h5>Bún Thịt Nướng Chả Giò</h5>
+                    <p class="price">40.000đ</p>
+                    <p>Thịt nướng thơm lừng, chả giò giòn, đậu phộng rang và nước mắm chua ngọt.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/banhxeo.webp" alt="Bánh Xèo Miền Nam"></div>
+                <div class="p-3">
+                    <h5>Bánh Xèo Miền Nam</h5>
+                    <p class="price">50.000đ</p>
+                    <p>Vỏ bánh vàng giòn béo nước cốt dừa, nhân tôm thịt cuốn rau sống.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/goicuon.jpg" alt="Gỏi Cuốn Tôm Thịt"></div>
+                <div class="p-3">
+                    <h5>Gỏi Cuốn Tôm Thịt</h5>
+                    <p class="price">25.000đ</p>
+                    <p>Món cuốn thanh mát với tôm, thịt luộc, bún, rau thơm chấm tương đen.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-4" id="row3">
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/caphe.webp" alt="Cà Phê Sữa Đá"></div>
+                <div class="p-3">
+                    <h5>Cà Phê Sữa Đá</h5>
+                    <p class="price">20.000đ</p>
+                    <p>Cà phê phin đậm đà kết hợp sữa đặc, thức uống quen thuộc mỗi sáng Sài Gòn.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/banhtrangtron.jpg" alt="Bánh Tráng Trộn"></div>
+                <div class="p-3">
+                    <h5>Bánh Tráng Trộn</h5>
+                    <p class="price">25.000đ</p>
+                    <p>Món ăn vặt quốc dân với xoài bào, khô bò, trứng cút, rau răm và muối tôm.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card text-center">
+                <div class="card-img-box"><img src="images/che.jpg" alt="Chè Sâm Bổ Lượng"></div>
+                <div class="p-3">
+                    <h5>Chè Sâm Bổ Lượng</h5>
+                    <p class="price">35.000đ</p>
+                    <p>Món tráng miệng giải nhiệt gồm nhãn nhục, hạt sen, bạch quả và phổ tai.</p>
+                    <a href="#" class="btn btn-orange">Xem chi tiết</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="section-title">TIN TỨC &amp; CẨM NANG ẨM THỰC</h2>
+
+    <div class="row g-4 mb-4" id="row4">
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card-img-box"><img src="images/vinhkhanh.webp" alt="Phố ẩm thực Quận 4"></div>
+                <div class="p-3">
+                    <small class="text-secondary">20/12/2026</small>
+                    <h5 class="mt-1">Khám phá phố ẩm thực Quận 4</h5>
+                    <p>Điểm hẹn sôi động về đêm với hàng loạt quán ốc và hải sản tươi ngon.</p>
+                    <a href="#" class="btn btn-outline-orange">Đọc thêm</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card-img-box"><img src="images/cholon.jpg" alt="Ẩm thực Chợ Lớn"></div>
+                <div class="p-3">
+                    <small class="text-secondary">18/12/2026</small>
+                    <h5 class="mt-1">Ẩm thực người Hoa ở Chợ Lớn</h5>
+                    <p>Hành trình thưởng thức dimsum, sủi cảo và vịt quay lâu đời tại Quận 5.</p>
+                    <a href="#" class="btn btn-outline-orange">Đọc thêm</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card-img-box"><img src="images/caphebet.webp" alt="Cà phê bệt TP.HCM"></div>
+                <div class="p-3">
+                    <small class="text-secondary">15/12/2026</small>
+                    <h5 class="mt-1">Văn hóa cà phê bệt TP.HCM</h5>
+                    <p>Nét sinh hoạt độc đáo gắn liền với tuổi trẻ và nhịp sống Sài Gòn.</p>
+                    <a href="#" class="btn btn-outline-orange">Đọc thêm</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4 mb-4" id="row5">
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card-img-box"><img src="images/lehoiamthuc.jpg" alt="Lễ hội ẩm thực TP.HCM"></div>
+                <div class="p-3">
+                    <small class="text-secondary">12/12/2026</small>
+                    <h5 class="mt-1">Lễ hội Ẩm thực TP.HCM cuối năm</h5>
+                    <p>Quy tụ nhiều gian hàng đặc sản ba miền ngay tại trung tâm Quận 1.</p>
+                    <a href="#" class="btn btn-outline-orange">Đọc thêm</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card-img-box"><img src="images/nuocmam.jpg" alt="Nước mắm cơm tấm"></div>
+                <div class="p-3">
+                    <small class="text-secondary">10/12/2026</small>
+                    <h5 class="mt-1">Bí quyết pha nước mắm cơm tấm</h5>
+                    <p>Cách pha nước mắm kẹo sánh, chua ngọt hài hòa chuẩn vị quán Sài Gòn.</p>
+                    <a href="#" class="btn btn-outline-orange">Đọc thêm</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="product-card">
+                <div class="card-img-box"><img src="images/hothiky.webp" alt="Chợ đêm Hồ Thị Kỷ"></div>
+                <div class="p-3">
+                    <small class="text-secondary">05/12/2026</small>
+                    <h5 class="mt-1">Top 5 khu chợ đêm ăn uống nổi tiếng</h5>
+                    <p>Khám phá chợ Hồ Thị Kỷ, chợ Bến Thành và các điểm ăn khuya hấp dẫn.</p>
+                    <a href="#" class="btn btn-outline-orange">Đọc thêm</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5. NỘI DUNG KHÁC -->
+    <div class="row g-4 mt-4 align-items-center" id="gioithieu">
+        <div class="col-md-5">
+            <div class="img-placeholder" style="height: 220px;">
+                <img src="images/saigon.jpg" alt="Giới thiệu ẩm thực TP.HCM">
+            </div>
+        </div>
+        <div class="col-md-7">
+            <div class="about-box">
+                <h3 style="color:#a04000; font-weight:bold;">Giới thiệu về SÀI GÒN FOOD</h3>
+                <p>Ẩm thực TP. Hồ Chí Minh là sự giao thoa độc đáo giữa hương vị ba miền cùng nét tinh tế của văn hóa Hoa và phương Tây.</p>
+                <p class="mb-0">Website tổng hợp những món ngon đặc trưng, địa điểm ăn uống hấp dẫn và tin tức ẩm thực dành cho những ai yêu thích hương vị phố thị.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="info-box text-center" id="lienhe">
+        <h4 style="color:#a04000; font-weight:bold;">Đăng ký nhận thông tin quán ngon mới nhất</h4>
+        <p>Để lại email của bạn để không bỏ lỡ các địa điểm ăn uống hấp dẫn tại TP.HCM!</p>
+        <form class="row justify-content-center g-2" onsubmit="event.preventDefault(); alert('Cảm ơn bạn đã đăng ký!'); this.reset();">
+            <div class="col-md-5">
+                <input type="email" class="form-control" placeholder="Nhập email của bạn..." required>
+            </div>
+            <div class="col-auto">
+                <button type="submit" class="btn btn-orange">Đăng ký</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- 6. FOOTER -->
+    <footer class="footer">
+        <div class="row g-4">
+            <div class="col-md-3">
+                <h5>SÀI GÒN FOOD</h5>
+                <p>Hương vị phố thị - Đậm đà bản sắc ẩm thực TP. Hồ Chí Minh.</p>
+            </div>
+            <div class="col-md-3">
+                <h5>Liên kết</h5>
+                <a href="index.html">Trang chủ</a>
+                <a href="#row1">Món ngon</a>
+                <a href="#row4">Tin tức</a>
+                <a href="#gioithieu">Giới thiệu</a>
+            </div>
+            <div class="col-md-3">
+                <h5>Khu vực</h5>
+                <a href="#row4">Quận 1 - Trung tâm</a>
+                <a href="#row4">Quận 5 - Chợ Lớn</a>
+                <a href="#row4">Quận 4 - Phố ẩm thực</a>
+                <a href="#row5">Chợ đêm Hồ Thị Kỷ</a>
+            </div>
+            <div class="col-md-3">
+                <h5>Liên hệ</h5>
+                <p class="mb-1">Địa chỉ: TP. Hồ Chí Minh</p>
+                <p class="mb-1">SĐT: 0123 456 789</p>
+                <p class="mb-1">Email: saigonfood@gmail.com</p>
+            </div>
+        </div>
+        <hr>
+        <p class="text-center mb-0">
+            © 2026 Bản quyền thuộc về <strong>Nguyễn Đăng Khôi - Web13B2</strong> | Chủ đề: Ẩm thực TP.HCM
+        </p>
+    </footer>
+
+</div>
+
+<!-- MODAL XEM CHI TIẾT MÓN ĂN / ĐỌC THÊM TIN TỨC (CHỈ 1 KHỐI) -->
+<div class="modal fade" id="detailModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+        <div class="modal-content" style="border-radius: 15px; overflow: hidden;">
+            <div class="modal-header" style="background: linear-gradient(to right, #e67e22, #f5b041); color: #4a2511;">
+                <h5 class="modal-title fw-bold" id="modalTitle">Tiêu đề</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Đóng"></button>
+            </div>
+            <div class="modal-body p-4">
+                <div class="row g-4 align-items-center">
+                    <div class="col-md-5">
+                        <img id="modalImg" src="" alt="" class="w-100 rounded-3" style="height: 240px; object-fit: cover;">
+                    </div>
+                    <div class="col-md-7">
+                        <div id="modalMeta" class="mb-2 fw-bold" style="color: #d35400;"></div>
+                        <p id="modalDesc" class="mb-2"></p>
+                        <div id="modalExtra" class="small text-secondary"></div>
+
+                        <div id="productControls" class="mt-3 pt-3 border-top">
+                            <p class="mb-2"><strong>Địa chỉ gợi ý:</strong> TP. Hồ Chí Minh</p>
+                            <p class="mb-3"><strong>Trạng thái:</strong> <span class="text-success fw-bold">Còn bán</span></p>
+                            <div class="d-flex align-items-center gap-2 mb-3">
+                                <label for="modalQty" class="fw-bold mb-0">Số lượng:</label>
+                                <input type="number" id="modalQty" class="form-control" value="1" min="1" max="20" style="width: 80px;">
+                            </div>
+                            <button type="button" class="btn btn-orange" onclick="orderItem()">Thêm vào giỏ hàng</button>
+                            <p id="modalMsg" class="text-success fw-bold mt-2 mb-0"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-outline-orange" data-bs-dismiss="modal">Đóng</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
